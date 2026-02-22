@@ -1,0 +1,18 @@
+target/
+.idea/
+.vscode/
+*.iml
+*.iws
+
+# Playwright
+test-results/
+traces/
+screenshots/
+
+# Allure
+allure-results/
+allure-report/
+.allure/
+
+# OS
+.DS_Store
